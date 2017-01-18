@@ -56,17 +56,17 @@ On the timing side, Meson is about 45% faster than Autotools at building and run
   - `NOCONFIGURE=1 ./autogen.sh`
   - `mkdir _build && pushd _build`
   - `../configure`
-  - `make -j$(($(nproc) - 1))`
-  - `make -j$(($(nproc) - 1)) check`
+  - `make -j$(($(nproc) + 2))`
+  - `make -j$(($(nproc) + 2)) check`
   - `popd && rm -rf _build`
 
 ##### Notes
 
   * Perform a `builddir != srcdir` build for a comparison with Meson; `autogen.sh` still dumps files inside the `srcdir`, which requires a full clean when rebuilding after a change to the build system
-  * `$(($(nproc) - 1))` yields an equivalent number of parallel jobs as Ninja would use
+  * `$(($(nproc) + 2))` yields an equivalent number of parallel jobs as Ninja would use
 
 #### Timing
 
-  - real	0m18.650s
-  - user	0m22.750s
-  - sys		0m4.056s
+  - real	0m17.823s
+  - user	0m22.650s
+  - sys	        0m4.271s

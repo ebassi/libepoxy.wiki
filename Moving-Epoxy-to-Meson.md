@@ -6,6 +6,7 @@
   - it does not use m4
   - it has a small, non-Turing complete language for defining the build
   - it uses modern tools to find dependencies
+  - it can be introspected through a simple JSON format
   - it's *really* fast
 
 Epoxy is a prime candidate for switching to Meson as its primary build system:
@@ -21,7 +22,7 @@ Porting to Meson yields fairly good results in terms of complexity:
 
 On the timing side, Meson is about 45% faster than Autotools at building and running the test suite:
 
-#### System
+#### Reference system
 
   * Dell XPS 13 "Kaby Lake"
     * Core i7-7500U (4 cores)

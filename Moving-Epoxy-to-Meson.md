@@ -1,5 +1,3 @@
-# Moving Epoxy to Meson
-
 [Meson](http://mesonbuild.com) is a new build system, written in Python, that generates [Ninja](http://ninja-build.com), Visual Studio, and XCode project files. It has appealing factors:
 
   - it's fast
